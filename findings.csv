@@ -1,5 +1,0 @@
-Finding #,User,Group,Issue,Decision (Keep / Remove / Needs Justification),Reason
-1,Dana Fox,SG-HR-Records,Finance employee is a member of the HR records group,Remove,Department is Finance and her approved group is SG-Finance-Payroll. She has no HR role or documented need for HR records.
-2,Jo Bennett,SG-Finance-Payroll,HR employee is a member of the Finance payroll group,Remove,Department is HR and her approved group is SG-HR-Records. She has no Finance role or documented need for payroll data.
-3,Chris Hale,SG-IT-Helpdesk,HR employee is a member of the IT help desk group,Remove,"Department is HR and his approved group is SG-HR-Records. He has no IT role, and help desk groups carry elevated support access."
-4,Ravi Kumar,SG-IT-Helpdesk,"Disabled, terminated contractor still a member (orphaned access)",Remove,Contract ended and his account is disabled. His roster entry shows no approved group. Leaver access should have been removed at offboarding.
