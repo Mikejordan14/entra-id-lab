@@ -157,6 +157,3 @@ entra-id-lab/
 └── screenshots/
 ```
 
-## Notes
-
-I used AI assistance (Claude) for guidance and study while working through this lab. I performed every step in my own tenant, and I can walk through each one.
