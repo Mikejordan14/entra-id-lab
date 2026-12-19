@@ -1,0 +1,17 @@
+Date,User,Change,Reason,Approved by,Ref
+2026-12-18,Noah Kim,Removed from SG-Finance-Payroll,Department transfer Finance to IT,Lab (simulated manager approval),Mover
+2026-12-18,Noah Kim,Added to SG-IT-Helpdesk,Department transfer Finance to IT,Lab (simulated manager approval),Mover
+2026-12-18,Noah Kim,Department set to IT; job title set to Help Desk Analyst,Department transfer,Lab (simulated manager approval),Mover
+2026-12-18,Ravi Kumar,Sessions revoked,Contract ended,Lab (simulated manager approval),Leaver
+2026-12-18,Ravi Kumar,Account disabled,Contract ended,Lab (simulated manager approval),Leaver
+2026-12-18,Ravi Kumar,Removed from SG-IT-Helpdesk,Contract ended,Lab (simulated manager approval),Leaver
+2026-12-18,Ravi Kumar,Account deleted (30-day recovery window),Contract ended,Lab (simulated manager approval),Leaver
+2026-12-18,Ravi Kumar,"Account restored from Deleted users, re-disabled",Restore exercise; no active access returned,Lab (simulated manager approval),Leaver
+2026-12-18,Jo Bennett,Added to SG-Finance-Payroll,Lab setup: planted for access review exercise,N/A (lab setup),Setup
+2026-12-18,Dana Fox,Added to SG-HR-Records,Lab setup: planted for access review exercise,N/A (lab setup),Setup
+2026-12-18,Chris Hale,Added to SG-IT-Helpdesk,Lab setup: planted for access review exercise,N/A (lab setup),Setup
+2026-12-18,Ravi Kumar,Added to SG-IT-Helpdesk,Lab setup: planted for access review exercise,N/A (lab setup),Setup
+2026-12-18,Dana Fox,Removed from SG-HR-Records,Access review finding,Lab (simulated manager approval),Finding #1
+2026-12-18,Jo Bennett,Removed from SG-Finance-Payroll,Access review finding,Lab (simulated manager approval),Finding #2
+2026-12-18,Chris Hale,Removed from SG-IT-Helpdesk,Access review finding,Lab (simulated manager approval),Finding #3
+2026-12-18,Ravi Kumar,Removed from SG-IT-Helpdesk,Access review finding,Lab (simulated manager approval),Finding #4
