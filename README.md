@@ -111,8 +111,6 @@ I compared each group's actual members to an **approved-access roster** (`roster
 3. Is there a business reason for this access?
 4. Did they move roles and keep old access?
 
-See [`docs/Access_Review_KB_Guide.pdf`](docs/Access_Review_KB_Guide.pdf) for the procedure with annotated screenshots.
-
 **Fixed state**
 
 ![Finance fixed](screenshots/finance-fixed.png)
@@ -138,8 +136,6 @@ entra-id-lab/
 ├── roster.csv              approved access (no passwords, no emails)
 ├── findings.csv
 ├── change-log.csv
-├── docs/
-│   └── Access_Review_KB_Guide.pdf
 └── screenshots/
 ```
 
