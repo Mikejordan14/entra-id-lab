@@ -130,20 +130,6 @@ All removals are recorded in [`change-log.csv`](change-log.csv) with a reference
 - **Keep a change log.** Every change needs a date, a reason, a reference and an approver.
 - **Two errors that look the same can have different causes.** The SSO error and the redirect loop needed separate fixes.
 
-## Limits of this lab
-
-- Entra ID **Free** tier: no Conditional Access policies and no Identity Governance access reviews yet. Security Defaults provided baseline MFA instead.
-- Linked sign-on only. I have **not** configured SAML or OIDC single sign-on in this lab.
-- Cloud-only identities. No on-premises Active Directory sync.
-- Manual administration through the portal. Scripting (PowerShell, Microsoft Graph) is a planned next step.
-
-## Next steps
-
-- [ ] Conditional Access (require MFA for the Finance group) and a real Entra access review, using a trial license
-- [ ] PowerShell / Microsoft Graph scripts to provision and offboard users
-- [ ] A short Python script that compares group exports against the roster
-- [ ] SC-300 study using this tenant
-
 ## Repository contents
 
 ```
