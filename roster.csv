@@ -1,0 +1,13 @@
+User,Department,Job title,Approved group,Status
+Evan Brooks,IT,Help Desk,SG-IT-Helpdesk,Active
+Maya Lopez,IT,Help Desk,SG-IT-Helpdesk,Active
+Priya Shah,IT,Help Desk,SG-IT-Helpdesk,Active
+Noah Kim,IT,Help Desk Analyst,SG-IT-Helpdesk,Active (transferred from Finance)
+Ravi Kumar,IT,Contractor,None,Terminated - account disabled
+Dana Fox,Finance,Finance,SG-Finance-Payroll,Active
+Grace Owens,Finance,Finance,SG-Finance-Payroll,Active
+Luis Ortega,Finance,Finance,SG-Finance-Payroll,Active
+Chris Hale,HR,HR,SG-HR-Records,Active
+Jo Bennett,HR,HR,SG-HR-Records,Active
+Sam Patel,HR,HR,SG-HR-Records,Active
+Tara Nguyen,HR,HR,SG-HR-Records,Active
