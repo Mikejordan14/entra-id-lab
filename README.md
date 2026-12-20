@@ -8,6 +8,9 @@ A hands-on lab in a personal Microsoft Entra ID tenant that walks through the id
 
 - Microsoft Entra ID **Free** tenant (personal lab, not a production system)
 - **Security Defaults** enabled (baseline MFA protection)
+
+![Security Defaults enabled](screenshots/00-security-defaults-enabled.png)
+
 - 12 fictional users across three departments (IT, Finance, HR), created from a bulk-create template
 - 3 security groups: `SG-IT-Helpdesk`, `SG-Finance-Payroll`, `SG-HR-Records`
 - 1 enterprise application: `Initiative Portal (Test)` (linked sign-on, assignment required)
@@ -38,6 +41,10 @@ Created 12 users and three security groups, then assigned each user to the group
 | SG-Finance-Payroll | Dana Fox, Grace Owens, Luis Ortega, Noah Kim |
 | SG-HR-Records | Chris Hale, Jo Bennett, Sam Patel, Tara Nguyen |
 
+![Finance members](screenshots/03-original-finance-members.png)
+![HR members](screenshots/04-original-hr-members.png)
+![IT members](screenshots/05-original-it-members.png)
+
 ## 2. Application access
 
 Added an enterprise app with **Assignment required = Yes** and assigned only `SG-Finance-Payroll`.
@@ -57,6 +64,10 @@ First test: launching the app failed with *"App launch failed: not configured fo
 - **Cause:** the app used *linked sign-on*, and the Sign-on URL was set to the app's own launcher address, so it redirected to itself in a loop.
 - **Fix:** pointed the Sign-on URL at a different destination (`https://example.com`) and retested. The loop stopped.
 - **Takeaway:** the first error was about SSO mode (linked sign-on doesn't add SSO), and the second was a configuration loop. They looked like one problem but were two.
+
+![App launch failed](screenshots/06d-error-sso-not-configured.png)
+![Too many redirects](screenshots/06e-error-too-many-redirects.png)
+![Linked sign-on before the fix](screenshots/06f-linked-signon-before-fix.png)
 
 ![Linked sign-on fixed](screenshots/06c-enterprise-app-linked-signon-fixed.png)
 
@@ -86,6 +97,8 @@ Ravi Kumar's contract ended.
 5. Restored it from **Deleted users**, then disabled it again
 6. Confirmed no group memberships came back
 
+![Ravi's group membership before offboarding](screenshots/09-ravi-groups-before.png)
+![Ravi in Deleted users](screenshots/13-ravi-deleted-users.png)
 ![Ravi disabled](screenshots/14-ravi-profile-disabled.png)
 
 The restore exercise mirrors a real restoration request: bring the account back, then confirm it comes back with no active access.
@@ -110,6 +123,12 @@ I compared each group's actual members to an **approved-access roster** (`roster
 2. Is the person still active?
 3. Is there a business reason for this access?
 4. Did they move roles and keep old access?
+
+**Before (problems planted)**
+
+![Finance planted](screenshots/finance-planted.png)
+![HR planted](screenshots/hr-planted.png)
+![IT planted](screenshots/it-planted.png)
 
 **Fixed state**
 
